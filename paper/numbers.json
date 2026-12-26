@@ -1,0 +1,224 @@
+{
+  "checks": [],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "census_limit": {
+      "auxiliary": false,
+      "key": "census_limit",
+      "note": "",
+      "ratio": null,
+      "raw": "5000",
+      "tex": "5000",
+      "word": "five thousand"
+    },
+    "d17_dfs_states": {
+      "auxiliary": false,
+      "key": "d17_dfs_states",
+      "note": "",
+      "ratio": null,
+      "raw": "8731",
+      "tex": "8731",
+      "word": "eight thousand seven hundred thirty-one"
+    },
+    "d17_edges": {
+      "auxiliary": false,
+      "key": "d17_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "d33_edges": {
+      "auxiliary": false,
+      "key": "d33_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "57",
+      "tex": "57",
+      "word": "fifty-seven"
+    },
+    "d513_H_size": {
+      "auxiliary": false,
+      "key": "d513_H_size",
+      "note": "",
+      "ratio": null,
+      "raw": "254",
+      "tex": "254",
+      "word": "two hundred fifty-four"
+    },
+    "d513_L_size": {
+      "auxiliary": false,
+      "key": "d513_L_size",
+      "note": "",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "d513_edges": {
+      "auxiliary": false,
+      "key": "d513_edges",
+      "note": "",
+      "ratio": null,
+      "raw": "1727",
+      "tex": "1727",
+      "word": "one thousand seven hundred twenty-seven"
+    },
+    "factor_p110503": {
+      "auxiliary": false,
+      "key": "factor_p110503",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "factor_p1257787": {
+      "auxiliary": false,
+      "key": "factor_p1257787",
+      "note": "",
+      "ratio": null,
+      "raw": "97",
+      "tex": "97",
+      "word": "ninety-seven"
+    },
+    "factor_p127": {
+      "auxiliary": false,
+      "key": "factor_p127",
+      "note": "",
+      "ratio": null,
+      "raw": "79",
+      "tex": "79",
+      "word": "seventy-nine"
+    },
+    "factor_p1279": {
+      "auxiliary": false,
+      "key": "factor_p1279",
+      "note": "",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "factor_p19": {
+      "auxiliary": false,
+      "key": "factor_p19",
+      "note": "",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "factor_p20996011": {
+      "auxiliary": false,
+      "key": "factor_p20996011",
+      "note": "",
+      "ratio": null,
+      "raw": "79",
+      "tex": "79",
+      "word": "seventy-nine"
+    },
+    "factor_p216091": {
+      "auxiliary": false,
+      "key": "factor_p216091",
+      "note": "",
+      "ratio": null,
+      "raw": "97",
+      "tex": "97",
+      "word": "ninety-seven"
+    },
+    "factor_p2203": {
+      "auxiliary": false,
+      "key": "factor_p2203",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "factor_p24036583": {
+      "auxiliary": false,
+      "key": "factor_p24036583",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "factor_p31": {
+      "auxiliary": false,
+      "key": "factor_p31",
+      "note": "",
+      "ratio": null,
+      "raw": "83",
+      "tex": "83",
+      "word": "eighty-three"
+    },
+    "factor_p4423": {
+      "auxiliary": false,
+      "key": "factor_p4423",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "factor_p607": {
+      "auxiliary": false,
+      "key": "factor_p607",
+      "note": "",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "mersenne_survivors_le_5000": {
+      "auxiliary": false,
+      "key": "mersenne_survivors_le_5000",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "mod12_7_primes_le_5000": {
+      "auxiliary": false,
+      "key": "mod12_7_primes_le_5000",
+      "note": "",
+      "ratio": null,
+      "raw": "171",
+      "tex": "171",
+      "word": "one hundred seventy-one"
+    },
+    "oeis_mersenne_mod12_survivors": {
+      "auxiliary": false,
+      "key": "oeis_mersenne_mod12_survivors",
+      "note": "",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "oeis_mersenne_total": {
+      "auxiliary": false,
+      "key": "oeis_mersenne_total",
+      "note": "",
+      "ratio": null,
+      "raw": "51",
+      "tex": "51",
+      "word": "fifty-one"
+    },
+    "primes_le_5000": {
+      "auxiliary": false,
+      "key": "primes_le_5000",
+      "note": "",
+      "ratio": null,
+      "raw": "669",
+      "tex": "669",
+      "word": "six hundred sixty-nine"
+    }
+  }
+}
