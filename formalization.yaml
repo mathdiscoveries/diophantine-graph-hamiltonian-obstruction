@@ -99,6 +99,15 @@ sources:
     location: "https://oeis.org/A000043"
     relationship: background
     note: "Reference sequence for Mersenne exponents p with 2^p - 1 prime."
+  - title: "Regularities of Twin, Triplet and Multiplet Prime Numbers"
+    authors:
+      - "H. J. Weber"
+    id: "https://arxiv.org/abs/1103.0447"
+    type: paper
+    location: "arXiv:1103.0447v3 (2012)"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Theorem 5 (exponent_prime_and_mod_twelve) combines and extends Lemma 3.3 (5 divides 2^p + 3 when p = 1 mod 4) and identity (42) (7 divides 2^p + 3 when p = 2 mod 3); the Lean proves both steps by its own argument."
 
 related_formalizations: []
 

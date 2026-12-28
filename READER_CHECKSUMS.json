@@ -30,16 +30,16 @@
       "path": "README.md",
       "source_sha256": "53e98cb9c4fb6891efe7df38f9227332580b0f00a04ce5309c1b4afc8a580561",
       "source_lines": 42,
-      "reader_sha256": "2163923e73593c83466312b2ca8c853ec860dabafe9fcf9da8a6a5459a186909",
-      "reader_lines": 44,
+      "reader_sha256": "20bf38f3d07c5ca97844360784b46e5beb515c2b4a0c838f00e1a636e5886161",
+      "reader_lines": 45,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
       "source_sha256": "192ff17f65e9075532699bb7812846e7f6da9d5962751722042a110e24e9380a",
       "source_lines": 157,
-      "reader_sha256": "ad30d48f59d43690b2870acca4e148c32f667894cdfefa13cc8e1135c01edcca",
-      "reader_lines": 157,
+      "reader_sha256": "27401f5379385bb3aa7e84c139275faa55b248b5cbc1f7d8e6327ab222299e16",
+      "reader_lines": 166,
       "summary": "standalone reader metadata export"
     }
   ]
