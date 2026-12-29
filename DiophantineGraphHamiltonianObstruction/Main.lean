@@ -19,8 +19,10 @@ import Mathlib.Tactic.Ring
 
 Proves all 6 compared theorems of `Challenge.lean` via:
 1. Elementary modular obstructions mod 4 and mod 8 (`diophEdge_mod_four_eight`);
-2. Complete neighbor characterization of `x = 2^(p+2)` (`neighbors_of_pow_two_succ_succ`);
-3. Complete odd-neighbor characterization of primes `q ∈ {2^p - 1, 2^p + 3}` (`odd_neighbors_of_prime_q`);
+2. Complete neighbor characterization of `x = 2^(p+2)` in `D_{x+1}` for natural `p ≥ 2`
+   (`neighbors_of_pow_two_succ_succ`).
+3. Complete odd-neighbor characterization of each prime `q ∈ {2^p - 1, 2^p + 3}`
+   in `D_{2^(p+2)+1}` for natural `p ≥ 2` (`odd_neighbors_of_prime_q`).
 4. Doubled-cycle algebraic cut obstruction (`|L| = 2u`, `|H| = 2u - 2`, `2(|L| - |H|) = 4 > 3`)
    proving `no_hamiltonian_path_of_prime_pair`;
 5. Companion exponent primality and mod-12 congruence (`exponent_prime_and_mod_twelve`);
@@ -603,7 +605,7 @@ theorem no_hamiltonian_path_of_prime_pair {p : ℕ} (hp : 2 ≤ p)
       Finset.card_erase_of_mem hx_mem, Finset.card_erase_of_mem hq2_mem,
       Finset.card_erase_of_mem hq1_mem, hZ_card, hB_card]
     omega
-  -- Pull back L and H to Fin (N + 1) via bijective w
+  -- Pull back L and H along w, which maps Fin (N + 1) bijectively onto {0, ..., N}.
   let Lidx : Finset (Fin (N + 1)) := Finset.univ.filter (fun i => w i ∈ L)
   let Hidx : Finset (Fin (N + 1)) := Finset.univ.filter (fun i => w i ∈ H)
   have hL_sub : L ⊆ Finset.range (N + 1) := by

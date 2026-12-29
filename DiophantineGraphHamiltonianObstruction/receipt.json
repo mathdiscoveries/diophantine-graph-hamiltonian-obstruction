@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "DiophantineGraphHamiltonianObstruction/Verify.lean",
-  "print_axioms_statements": 6,
+  "declarations_verified": 6,
+  "axioms_stdout_sha256": "97982d6e6ee2bbb1274b203d96c27d1cd35d62394b0cc10531dfb18746bf5fe6",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -120,150 +121,6 @@
     },
     "errors": []
   },
-  "target": "DiophantineGraphHamiltonianObstruction",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "DiophantineGraphHamiltonianObstruction/Sanity.lean",
-  "source_files": 5,
-  "sources_sha256": "96b1b0903ff3b245ada808efa1299f64b4a3abaf57dd70ebda6e56f4979463c6",
-  "per_file_sha256": {
-    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
-    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
-    "DiophantineGraphHamiltonianObstruction/Main.lean": "6c3685c49c3e15a46b7344efea7f4af9668645dd64f875c006fed28371c7bd8f",
-    "DiophantineGraphHamiltonianObstruction/Sanity.lean": "c3312c95630b2fb1ddeffd6c52546640e1d314b5a7ffdd1bb8daecafd14285af",
-    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d"
-  },
-  "inputs_sha256": {
-    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d",
-    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
-    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
-    "DiophantineGraphHamiltonianObstruction/Main.lean": "6c3685c49c3e15a46b7344efea7f4af9668645dd64f875c006fed28371c7bd8f",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980"
-  },
-  "per_file_code_signatures": {
-    "DiophantineGraphHamiltonianObstruction.lean": {
-      "code_sha256": "049179ce2410062fd2f7a1bb582af80d27bb4e76bf7091ae3a3b6627ff34141f",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DiophantineGraphHamiltonianObstruction/Defs.lean": {
-      "code_sha256": "14c89b098580d8218114c9f7c3761835dc56b4a118a5b205c7a19ad531233d9c",
-      "code_lines": 14,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DiophantineGraphHamiltonianObstruction/Main.lean": {
-      "code_sha256": "a1223b38d86cf839471ad271396b94dc4e5629834cd9e7972ddc885d08b9a279",
-      "code_lines": 798,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DiophantineGraphHamiltonianObstruction/Sanity.lean": {
-      "code_sha256": "614819b99d1cf23a3739558dc5d38ec8159fa177642d4393c11f6328721d03ef",
-      "code_lines": 56,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          27,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "DiophantineGraphHamiltonianObstruction/Verify.lean": {
-      "code_sha256": "a0d3c84f3ea85f0eec2ab39412b9644616cf7497ff453decf0c6b6ad8a0f9d1e",
-      "code_lines": 8,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980",
-    "lakefile.toml": "a8a39155a8613b773d769170f94c603e00c01cbba6f56e01fe80c7af7d01660f"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous",
-      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_pos",
-      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_pos",
-      "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous",
-      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_pos",
-      "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous",
-      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_neg",
-      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_neg",
-      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg",
-      "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous",
-      "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 5,
-    "positive_tests": 3,
-    "negative_tests": 3,
-    "errors": []
-  },
-  "declarations_verified": 6,
-  "axioms_stdout_sha256": "97982d6e6ee2bbb1274b203d96c27d1cd35d62394b0cc10531dfb18746bf5fe6",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -284,6 +141,7 @@
     "spec_comparator_checked": 9,
     "spec_comparator_theorems_checked": 6,
     "spec_comparator_definitions_checked": 3,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -582,5 +440,147 @@
         "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg"
       ]
     }
+  },
+  "target": "DiophantineGraphHamiltonianObstruction",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DiophantineGraphHamiltonianObstruction/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "4d6e10dbe7003fbe817adf78113c32c82c15e1fdacc35b1302e9bca04b040d98",
+  "per_file_sha256": {
+    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
+    "DiophantineGraphHamiltonianObstruction/Main.lean": "34b823e1635d4322d01e2b51c4c21766d7beb02b58472bf7aedc70cb658f85a3",
+    "DiophantineGraphHamiltonianObstruction/Sanity.lean": "c3312c95630b2fb1ddeffd6c52546640e1d314b5a7ffdd1bb8daecafd14285af",
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d"
+  },
+  "inputs_sha256": {
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d",
+    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
+    "DiophantineGraphHamiltonianObstruction/Main.lean": "34b823e1635d4322d01e2b51c4c21766d7beb02b58472bf7aedc70cb658f85a3",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980"
+  },
+  "per_file_code_signatures": {
+    "DiophantineGraphHamiltonianObstruction.lean": {
+      "code_sha256": "049179ce2410062fd2f7a1bb582af80d27bb4e76bf7091ae3a3b6627ff34141f",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": {
+      "code_sha256": "14c89b098580d8218114c9f7c3761835dc56b4a118a5b205c7a19ad531233d9c",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Main.lean": {
+      "code_sha256": "a1223b38d86cf839471ad271396b94dc4e5629834cd9e7972ddc885d08b9a279",
+      "code_lines": 798,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Sanity.lean": {
+      "code_sha256": "614819b99d1cf23a3739558dc5d38ec8159fa177642d4393c11f6328721d03ef",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": {
+      "code_sha256": "a0d3c84f3ea85f0eec2ab39412b9644616cf7497ff453decf0c6b6ad8a0f9d1e",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980",
+    "lakefile.toml": "a8a39155a8613b773d769170f94c603e00c01cbba6f56e01fe80c7af7d01660f"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 3,
+    "negative_tests": 3,
+    "errors": []
   }
 }
