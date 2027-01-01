@@ -10,7 +10,8 @@ Independently verifies in exact integer arithmetic:
 4. Exact exhaustive backtracking confirmation that D_17 has no Hamiltonian path,
    verification of Batta-Hajdu-Pongracz's explicit Hamiltonian path at N = 16k^2
    for k = 1, 2, 3 (N = 16, 64, 144), and verification of the Math.SE 5090086
-   two-run path at N = m^2 - 1 (and N = m^2) for odd m in {3, 5, 7, 9}.
+   two-run path at N = m^2 - 1 and of the paper's extension to N = m^2 for odd m
+   in {3, 5, 7, 9}.
 5. Deterministic prime-pair census for all 2 <= p <= 5000 (Theorem 5 filter +
    bit-shift Lucas-Lehmer test + explicit small prime factors of 2^p + 3 for all
    7 surviving Mersenne exponents p in {19, 31, 127, 607, 1279, 2203, 4423}),
