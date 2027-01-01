@@ -1,4 +1,4 @@
-# No Hamiltonian Path in the Diophantine Graph `D_N` at `N = 2^(p+2) + 1` When `2^p - 1` and `2^p + 3` Are Both Prime
+# A Hamiltonian path obstruction in Diophantine graphs
 
 Lean 4.35 + Mathlib formalization packaged for the Palomar Registry.
 

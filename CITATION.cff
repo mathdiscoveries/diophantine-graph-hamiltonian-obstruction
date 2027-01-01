@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "No Hamiltonian Path in the Diophantine Graph D_N at N = 2^(p+2) + 1 When 2^p - 1 and 2^p + 3 Are Both Prime"
+title: "A Hamiltonian path obstruction in Diophantine graphs"
 message: "If you use this formalization, please cite it using the metadata from this file."
 type: software
 authors:

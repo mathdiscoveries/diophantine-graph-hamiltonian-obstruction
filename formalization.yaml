@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "No Hamiltonian Path in the Diophantine Graph D_N at N = 2^(p+2) + 1 (p >= 2) When 2^p - 1 and 2^p + 3 Are Both Prime"
+  name: "A Hamiltonian path obstruction in Diophantine graphs"
   description: "Let D_N be the Diophantine graph on {1, ..., N} joining distinct integers a, b whenever ab + 1 is a perfect square. We formalize in pure-kernel Lean 4 (3 main results and 3 supporting propositions, 6 of 6 compared theorems, zero sorry in the proof library, zero native_decide, standard axioms only) that for every integer p >= 2 such that both 2^p - 1 and 2^p + 3 are prime, D_N has no Hamiltonian path at N = 2^(p+2) + 1. The proof uses an exact doubled-cycle algebraic cut (|L| = 2*2^p, |H| = 2*2^p - 2, requiring at least 4 directed arcs from L to vertices outside H on the augmented cycle while at most 3 are possible) built on the complete neighborhood of 2^(p+2) and the odd neighborhoods of 2^p - 1 and 2^p + 3. We also prove that every such p > 3 is prime with p = 7 (mod 12), and deduce unconditionally that D_17, D_33, and D_513 have no Hamiltonian path. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/diophantine-graph-hamiltonian-obstruction"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C45", "11D09", "11A41"]
 
 sources:
-  - title: "No Hamiltonian Path in the Diophantine Graph D_N at N = 2^(p+2) + 1 When 2^p - 1 and 2^p + 3 Are Both Prime"
+  - title: "A Hamiltonian path obstruction in Diophantine graphs"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25294666"

@@ -5,7 +5,7 @@
       "orcid": "https://orcid.org/0000-0001-6221-9014"
     }
   ],
-  "title": "No Hamiltonian Path in the Diophantine Graph D_N at N = 2^(p+2) + 1 (p >= 2) When 2^p - 1 and 2^p + 3 Are Both Prime",
+  "title": "A Hamiltonian path obstruction in Diophantine graphs",
   "description": "Standalone Lean 4.35 + Mathlib formalization proving 3 main results and 3 supporting propositions (6 of 6 compared theorems, zero sorry in Solution.lean and the proof library while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external barriers, standard axioms only): for every integer p >= 2 such that both 2^p - 1 and 2^p + 3 are prime, the Diophantine graph D_N at N = 2^(p+2) + 1 has no Hamiltonian path; every such p > 3 is prime with p = 7 (mod 12); and unconditionally D_17, D_33, and D_513 have no Hamiltonian path. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/diophantine-graph-hamiltonian-obstruction",
   "upload_type": "software",
   "access_right": "open",
